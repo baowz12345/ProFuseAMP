@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this code or these results, cite the article below.
+title: ProFuseAMP, a fusion of profile and protein language model posteriors for antimicrobial peptide source prediction
+abstract: >-
+  Code, descriptors, stored out-of-fold predictions and manuscript sources for a six-class
+  antimicrobial peptide source benchmark on APD6. The released model fuses a frozen 650M
+  protein language model with a position-specific profile at the posterior level.
+# TODO replace the bracketed names with the byline of the submitted manuscript
+authors:
+  - family-names: "[Author One]"
+    given-names: "[Given]"
+  - family-names: "[Author Two]"
+    given-names: "[Given]"
+  - family-names: "[Author Three]"
+    given-names: "[Given]"
+license: MIT
+repository-code: "https://github.com/baowz12345/ProFuseAMP"
+keywords:
+  - antimicrobial peptides
+  - protein language model
+  - position-specific scoring matrix
+  - late fusion
+  - multi-class classification

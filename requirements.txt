@@ -1,0 +1,20 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+scikit-learn>=1.5
+xgboost>=2.1
+matplotlib>=3.9
+seaborn>=0.13
+umap-learn>=0.5
+shap>=0.46
+biopython>=1.84
+joblib>=1.4
+tqdm>=4.66
+torch>=2.4
+transformers>=4.44
+tabpfn>=2.0
+python-docx>=1.1
+python-pptx>=1.0
+pywin32>=306; sys_platform == "win32"
+pymupdf>=1.24
+Pillow>=10.4
